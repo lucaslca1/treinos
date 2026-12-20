@@ -367,13 +367,61 @@ body{background:radial-gradient(900px 380px at 50% -10%,rgba(0,199,190,.06),tran
 .load-sug{background:rgba(0,199,190,.08);border-color:rgba(0,199,190,.22);color:var(--accent)}
 .complete-btn.ready,.modal-btn.primary,.apply-all,.bw-input-row button{background:var(--accent);color:#04211f}
 :root[data-theme="light"] .complete-btn.ready,:root[data-theme="light"] .modal-btn.primary,:root[data-theme="light"] .apply-all,:root[data-theme="light"] .bw-input-row button{color:#fff}
+/* ---- dia/semana com arrastar ---- */
+.swipe-pane{touch-action:pan-y;will-change:transform}
+#screen-today,#screen-week{touch-action:pan-y}
+.today-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.today-back{background:var(--card);border:1px solid var(--accent);color:var(--accent);border-radius:20px;padding:6px 14px;font-family:'Outfit';font-size:12px;font-weight:600;cursor:pointer;margin-top:16px;white-space:nowrap}
+.day-strip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:4px 0 14px}
+.dpill{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:8px 0 6px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;font-family:'Outfit';color:var(--text2);transition:background .2s,border-color .2s,transform .1s}
+.dpill:active{transform:scale(.94)}
+.dpill .dp-l{font-size:10px;letter-spacing:.5px;text-transform:uppercase;color:var(--text3)}
+.dpill .dp-n{font-size:16px;font-weight:600;color:var(--text)}
+.dpill .dp-dots{display:flex;gap:3px;height:6px;align-items:center}
+.dpill.today{border-color:var(--accent)}
+.dpill.sel{background:var(--accent);border-color:var(--accent)}
+.dpill.sel .dp-l,.dpill.sel .dp-n{color:#fff}
+.dd{display:inline-block;width:5px;height:5px;border-radius:50%}
+.dd.gym{background:var(--accent)}.dd.run{background:var(--amber)}.dd.rest{background:var(--text3)}.dd.ok{background:var(--green)}
+.dpill.sel .dd.gym{background:#fff}
+.swipe-hint{text-align:center;font-size:11px;color:var(--text3);margin:10px 0 4px}
+.day-ex{margin-top:12px;border-top:1px solid var(--border);padding-top:10px}
+.day-ex-h{font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.day-ex-row{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid rgba(128,128,128,.08);cursor:pointer}
+.day-ex-row:last-child{border-bottom:none}
+.dxr-n{width:18px;height:18px;border-radius:50%;background:var(--card2);font-size:10px;color:var(--text2);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.dxr-name{flex:1;font-size:13px;color:var(--text)}
+.dxr-k{font-size:9px;color:var(--text3);margin-left:6px;text-transform:uppercase;letter-spacing:.4px}
+.dxr-sr{font-size:12px;color:var(--accent);white-space:nowrap}
+.dxr-i{width:20px;height:20px;border-radius:50%;border:1px solid var(--border);font-size:11px;color:var(--text2);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.wc-cta{margin-top:10px;font-size:13px;font-weight:600;color:var(--accent)}
+.week-nav-btn{background:var(--card);border:1px solid var(--border);border-radius:10px;width:36px;height:36px;color:var(--text);font-size:18px;cursor:pointer}
+.week-day .wd-dots{display:flex;gap:3px;justify-content:center;margin-top:4px;height:6px}
+/* ---- tipos e como fazer ---- */
+.xchips{display:flex;flex-wrap:wrap;gap:5px}
+.xchip{font-size:10px;padding:2px 8px;border-radius:10px;background:var(--card2);color:var(--text2);border:1px solid var(--border)}
+.xchip.k-c{color:var(--accent);border-color:rgba(139,122,255,.35)}
+.xchip.k-i{color:var(--blue);border-color:rgba(96,165,250,.35)}
+.ex-howto{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px}
+.howto-btn{background:rgba(139,122,255,.1);border:1px solid rgba(139,122,255,.3);color:var(--accent);border-radius:8px;padding:6px 10px;font-family:'Outfit';font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+.ex-swap{background:none;border:1px solid var(--border);color:var(--text2);border-radius:8px;padding:6px 10px;font-family:'Outfit';font-size:12px;cursor:pointer}
+.ht-sec{margin-bottom:14px}
+.ht-lbl{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--text3);margin-bottom:4px}
+.ht-txt{font-size:14px;color:var(--text);line-height:1.5}
+.ht-steps,.ht-err{padding-left:20px;font-size:14px;line-height:1.55;color:var(--text)}
+.ht-steps li{margin-bottom:6px}
+.ht-err li{color:var(--text2);margin-bottom:4px}
+.ht-video{display:block;text-align:center;background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:12px;color:var(--text);text-decoration:none;font-size:14px;font-weight:600;margin-bottom:8px}
+.sw-info-btn{background:none;border:1px solid var(--border);color:var(--text2);border-radius:50%;width:26px;height:26px;font-size:12px;cursor:pointer;flex-shrink:0;font-family:'Outfit'}
+.swap-item .swap-right{display:flex;align-items:center;gap:8px}
 </style>
 </head>
 <body>
 <div class="screen active" id="screen-today">
-  <div class="header"><h1 id="greeting"></h1><p id="today-date"></p></div>
+  <div class="today-top"><div class="header"><h1 id="greeting"></h1><p id="today-date"></p></div><button class="today-back" id="today-back" onclick="goDay(0)" style="display:none">Hoje</button></div>
   <div class="meso-pill" id="meso-pill" onclick="showMesoModal()"><span class="dot"></span><span class="week" id="meso-week">Semana 1</span><span class="label">de 4 · Mesociclo</span></div>
-  <div id="today-workouts"></div>
+  <div class="day-strip" id="day-strip"></div>
+  <div id="today-workouts" class="swipe-pane"></div>
 </div>
 <div class="screen" id="screen-detail">
   <div class="detail-header"><div class="detail-back" onclick="goBack()">&#8592;</div><div class="detail-title"><h2 id="detail-name"></h2><p id="detail-sub"></p></div></div>
@@ -387,13 +435,13 @@ body{background:radial-gradient(900px 380px at 50% -10%,rgba(0,199,190,.06),tran
   <div class="header" style="display:flex;justify-content:space-between;align-items:center">
     <div><h1>Semana</h1><p id="week-range"></p></div>
     <div style="display:flex;gap:8px">
-      <button onclick="navWeek(-1)" style="background:var(--card);border:1px solid var(--border);border-radius:10px;width:36px;height:36px;color:var(--text);font-size:18px;cursor:pointer">&#8592;</button>
-      <button onclick="navWeek(0)" id="week-today-btn" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:0 12px;height:36px;color:var(--text2);font-family:Outfit;font-size:12px;cursor:pointer;display:none">hoje</button>
-      <button onclick="navWeek(1)" style="background:var(--card);border:1px solid var(--border);border-radius:10px;width:36px;height:36px;color:var(--text);font-size:18px;cursor:pointer">&#8594;</button>
+      <button class="week-nav-btn" onclick="goWeek(-1)" aria-label="Semana anterior">&#8592;</button>
+      <button onclick="goWeek(0)" id="week-today-btn" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:0 12px;height:36px;color:var(--text2);font-family:Outfit;font-size:12px;cursor:pointer;display:none">hoje</button>
+      <button class="week-nav-btn" onclick="goWeek(1)" aria-label="Próxima semana">&#8594;</button>
     </div>
   </div>
   <div class="meso-pill" id="meso-pill-week" onclick="showMesoModal()"><span class="dot"></span><span class="week" id="meso-week2">Semana 1</span><span class="label">de 4 · Mesociclo</span></div>
-  <div class="week-grid" id="week-grid"></div>
+  <div class="week-grid swipe-pane" id="week-grid"></div><div id="week-hint"></div>
   <button class="export-btn" style="margin-top:8px;border-color:var(--border);color:var(--text2);background:var(--card)" onclick="openSchedEditor()">&#9997; Editar grade semanal</button>
 </div>
 <div class="screen" id="screen-history">
@@ -438,8 +486,9 @@ body{background:radial-gradient(900px 380px at 50% -10%,rgba(0,199,190,.06),tran
 <button class="modal-btn primary" style="margin-top:16px" onclick="saveNewRun()">Criar treino</button>
 <button class="modal-cancel" onclick="closeNewRunModal()">Cancelar</button>
 </div></div>
+<div class="modal-overlay" id="howto-modal" onclick="closeHowto()"><div class="modal" onclick="event.stopPropagation()"><div id="howto-body"></div><button class="modal-btn" onclick="closeHowto()">Fechar</button></div></div>
 <nav class="nav">
-  <button class="active" onclick="sw('today',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Hoje</button>
+  <button class="active" onclick="dayOff=0;sw('today',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Hoje</button>
   <button onclick="sw('week',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg>Semana</button>
   <button onclick="sw('running',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 4v4l4-2"/><path d="M7 8l-3 8h4l-2 6 8-10h-4l3-6z"/></svg>Corrida</button>
   <button onclick="sw('history',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 16l4-6 4 4 5-7"/></svg>Histórico</button>
@@ -543,6 +592,17 @@ const CAT={
     {name:'Panturrilha no leg press',defKg:80,unit:'kg',eq:'maquina'},
     {name:'Panturrilha em pé c/ halter',defKg:20,unit:'kg/lado',eq:'livre'}
   ]}
+  ,corrida:{name:'Corredor',ex:[
+    {name:'Elevação de tíbia na parede',defKg:0,unit:'corpo',eq:'corpo'},
+    {name:'Panturrilha unilateral no degrau',defKg:0,unit:'corpo',eq:'corpo'},
+    {name:'Step-up c/ halteres',defKg:10,unit:'kg/lado',eq:'livre'},
+    {name:'Ponte unilateral',defKg:0,unit:'corpo',eq:'corpo'},
+    {name:'Flexão nórdica',defKg:0,unit:'corpo',eq:'corpo'},
+    {name:'Prancha Copenhagen',defKg:0,unit:'tempo',eq:'corpo'},
+    {name:'Dead bug',defKg:0,unit:'corpo',eq:'corpo'},
+    {name:'Caminhada do fazendeiro',defKg:24,unit:'kg/lado',eq:'livre'},
+    {name:'Monster walk c/ elástico',defKg:0,unit:'corpo',eq:'corpo'}
+  ]}
 };
 
 // ========== WORKOUT SPLITS ==========
@@ -614,6 +674,182 @@ const TIPS={
 'Good morning':'Barra no trapézio, flexionar o quadril com pernas quase retas. Costas retas, voltar apertando o posterior.',
 'Passada c/ halteres':'Passo longo à frente, descer o joelho de trás. Voltar empurrando com o pé da frente.'
 };
+// ========== COMO FAZER (instruções de execução) ==========
+// t: 'c' = composto (vários músculos), 'i' = isolado. m: músculos. p: passo a passo. e: erros comuns.
+const HOWTO={
+'Supino reto c/ barra':{t:'c',m:'Peitoral, tríceps e ombro da frente',p:['Deite com os olhos embaixo da barra e os pés firmes no chão.','Pegue a barra um pouco mais aberto que os ombros, junte as escápulas e mantenha um leve arco nas costas.','Desça a barra controlando até encostar na linha do peito, com os cotovelos a uns 45° do corpo.','Empurre para cima até quase esticar os braços, sem tirar o quadril do banco.'],e:['Quicar a barra no peito.','Abrir os cotovelos a 90°, o que força o ombro.']},
+'Supino inclinado c/ halteres':{t:'c',m:'Parte de cima do peitoral, ombro da frente e tríceps',p:['Ajuste o banco entre 30° e 45°.','Suba os halteres apoiados nas coxas e deite já com eles na altura do peito.','Desça até sentir o peito alongar, cotovelos um pouco abaixo do banco.','Empurre para cima aproximando os halteres no topo, sem bater um no outro.'],e:['Banco inclinado demais, que vira exercício de ombro.','Descer rápido e sem controle.']},
+'Supino declinado c/ barra':{t:'c',m:'Parte de baixo do peitoral e tríceps',p:['Prenda os pés no apoio do banco declinado.','Tire a barra com cuidado, de preferência com alguém ajudando.','Desça até a parte de baixo do peito.','Empurre de volta em linha reta.'],e:['Treinar pesado sem ninguém por perto.','Deixar a barra descer em direção ao pescoço.']},
+'Supino reto c/ halteres':{t:'c',m:'Peitoral, tríceps e ombro da frente',p:['Deite no banco reto com um halter em cada mão sobre o peito.','Junte as escápulas e firme os pés.','Desça os halteres pela lateral do peito, cotovelos a uns 45°.','Suba aproximando os halteres no topo.'],e:['Descer além do que o ombro aguenta.','Deixar o punho dobrar para trás.']},
+'Crucifixo inclinado':{t:'i',m:'Peitoral, principalmente a parte de cima',p:['Banco a 30°, halteres acima do peito com as palmas viradas uma para a outra.','Cotovelos levemente dobrados e parados o tempo todo.','Abra os braços em arco até sentir o peito alongar.','Volte pelo mesmo arco, como se abraçasse uma árvore.'],e:['Dobrar e esticar os cotovelos, que vira supino.','Usar carga alta e perder o controle embaixo.']},
+'Crucifixo reto c/ halteres':{t:'i',m:'Peitoral',p:['Deite no banco reto, halteres acima do peito com as palmas viradas uma para a outra.','Cotovelos levemente dobrados e parados.','Abra os braços em arco até sentir o peito alongar.','Volte pelo mesmo arco até os halteres quase se tocarem.'],e:['Dobrar e esticar os cotovelos.','Descer além do conforto do ombro.']},
+'Crossover (cabo)':{t:'i',m:'Peitoral',p:['Polias na altura dos ombros ou acima, uma alça em cada mão.','Dê um passo à frente, tronco levemente inclinado e cotovelos um pouco dobrados.','Traga as mãos para a frente e para baixo até se encontrarem.','Volte devagar até sentir o peito alongar.'],e:['Puxar com os braços em vez de fechar com o peito.','Encolher os ombros durante o movimento.']},
+'Chest press máquina':{t:'c',m:'Peitoral, tríceps e ombro da frente',p:['Ajuste o banco para as alças ficarem na altura do meio do peito.','Costas apoiadas e escápulas juntas.','Empurre até quase esticar os braços.','Volte controlando até sentir o peito alongar.'],e:['Banco alto ou baixo demais.','Tirar as costas do encosto.']},
+'Flexão':{t:'c',m:'Peitoral, tríceps, ombros e abdômen',p:['Mãos um pouco mais abertas que os ombros, corpo reto da cabeça aos pés.','Contraia abdômen e glúteos.','Desça até o peito quase tocar o chão, cotovelos a uns 45°.','Empurre o chão até esticar os braços.'],e:['Deixar o quadril cair.','Fazer só meio movimento.']},
+'Flexão declinada':{t:'c',m:'Parte de cima do peitoral, ombros e tríceps',p:['Pés apoiados num banco, mãos no chão.','Corpo reto e abdômen firme.','Desça até o peito chegar perto do chão.','Empurre de volta.'],e:['Quadril alto demais.','Deixar a cabeça cair.']},
+'Tríceps corda no pulley':{t:'i',m:'Tríceps',p:['Polia alta com a corda, pegada com as palmas viradas uma para a outra.','Cotovelos colados no corpo, tronco levemente à frente.','Estenda os braços para baixo e abra as pontas da corda no final.','Suba devagar até o antebraço passar de 90°.'],e:['Mexer os cotovelos para frente e para trás.','Usar o peso do corpo para empurrar.']},
+'Tríceps testa c/ barra EZ':{t:'i',m:'Tríceps',p:['Deite no banco segurando a barra EZ com os braços esticados acima do peito.','Mantenha os cotovelos apontando para o teto.','Dobre só os cotovelos e desça a barra até perto da testa.','Estenda de volta sem travar o cotovelo com força.'],e:['Abrir os cotovelos para fora.','Descer rápido perto do rosto.']},
+'Paralelas':{t:'c',m:'Tríceps, parte de baixo do peitoral e ombro da frente',p:['Segure as barras com os braços esticados e o corpo suspenso.','Tronco reto foca no tríceps, tronco inclinado à frente foca no peito.','Desça até os cotovelos formarem uns 90°.','Empurre de volta até esticar os braços.'],e:['Descer demais e forçar o ombro.','Balançar as pernas para subir.']},
+'Tríceps francês c/ halter':{t:'i',m:'Tríceps (cabeça longa)',p:['Sentado, segure um halter com as duas mãos acima da cabeça.','Cotovelos apontando para cima, perto da cabeça.','Desça o halter atrás da cabeça dobrando só os cotovelos.','Estenda de volta.'],e:['Abrir muito os cotovelos.','Arquear a lombar.']},
+'Tríceps kickback':{t:'i',m:'Tríceps',p:['Apoie uma mão e um joelho no banco, tronco paralelo ao chão.','Braço que trabalha colado no corpo, cotovelo a 90°.','Estenda o braço para trás até ficar reto.','Volte devagar sem mexer o cotovelo.'],e:['Balançar o braço.','Carga que impede esticar por completo.']},
+'Extensão overhead c/ halter':{t:'i',m:'Tríceps (cabeça longa)',p:['Em pé ou sentado, halter numa mão acima da cabeça.','Cotovelo apontado para cima e perto da cabeça.','Desça o halter atrás da cabeça.','Estenda o braço de volta.'],e:['Deixar o cotovelo abrir.','Compensar com a lombar.']},
+'Mergulho no banco':{t:'c',m:'Tríceps e ombro da frente',p:['Mãos na borda de um banco atrás de você, pernas à frente.','Quadril perto do banco.','Desça dobrando os cotovelos até uns 90°.','Empurre de volta.'],e:['Descer demais e forçar o ombro.','Afastar o quadril do banco.']},
+'Tríceps pulley barra reta':{t:'i',m:'Tríceps',p:['Polia alta com barra reta, pegada por cima.','Cotovelos colados no corpo.','Empurre a barra até esticar os braços.','Volte até o antebraço passar de 90°.'],e:['Cotovelos saindo do lugar.','Inclinar o corpo por cima da barra.']},
+'Barra fixa (ou pulldown)':{t:'c',m:'Dorsais, bíceps e meio das costas',p:['Pegada um pouco mais aberta que os ombros, braços esticados.','Puxe as escápulas para baixo antes de dobrar os braços.','Leve o peito em direção à barra, puxando com os cotovelos.','Desça devagar até esticar os braços.'],e:['Balançar o corpo para subir.','Subir só até a metade.']},
+'Remada curvada c/ barra':{t:'c',m:'Dorsais, meio das costas, bíceps e lombar',p:['Pés na largura do quadril, joelhos levemente dobrados.','Incline o tronco a uns 45° com as costas retas.','Puxe a barra até a barriga levando os cotovelos para trás.','Desça controlando, sem arredondar as costas.'],e:['Arredondar a lombar.','Levantar o tronco para dar impulso.']},
+'Remada unilateral c/ haltere':{t:'c',m:'Dorsais e meio das costas',p:['Apoie a mão e o joelho do mesmo lado no banco.','Costas retas e paralelas ao chão.','Puxe o halter em direção ao quadril, cotovelo perto do corpo.','Desça até esticar o braço.'],e:['Girar o tronco para subir.','Puxar com o bíceps em vez do cotovelo.']},
+'Pulldown triângulo':{t:'c',m:'Dorsais e bíceps',p:['Sente com as coxas presas e o triângulo nas mãos.','Incline o tronco um pouco para trás.','Puxe até a parte de cima do peito.','Suba devagar até esticar os braços.'],e:['Deitar o corpo para puxar até a barriga.','Soltar a carga de uma vez.']},
+'Remada cavalinho':{t:'c',m:'Meio das costas e dorsais',p:['Posicione-se sobre a barra com as costas retas.','Joelhos levemente dobrados, tronco a uns 45°.','Puxe a pegada em direção ao peito.','Desça controlando.'],e:['Arredondar as costas.','Usar o quadril para jogar o peso.']},
+'Remada baixa (cabo)':{t:'c',m:'Meio das costas, dorsais e bíceps',p:['Sente com os pés apoiados e os joelhos levemente dobrados.','Coluna reta e peito aberto.','Puxe a pegada até a barriga juntando as escápulas.','Volte esticando os braços sem curvar as costas.'],e:['Jogar o tronco para trás para puxar.','Encolher os ombros.']},
+'Pullover c/ halter':{t:'i',m:'Dorsais e peitoral',p:['Deite no banco com o halter acima do peito, seguro com as duas mãos.','Cotovelos levemente dobrados.','Leve o halter para trás da cabeça em arco.','Volte até ficar acima do peito.'],e:['Dobrar e esticar os cotovelos.','Descer além do que o ombro aguenta.']},
+'Pulldown aberto':{t:'c',m:'Dorsais',p:['Pegada aberta na barra, coxas presas.','Puxe as escápulas para baixo primeiro.','Puxe a barra até a parte de cima do peito.','Suba devagar.'],e:['Puxar por trás da nuca.','Usar o corpo para jogar a carga.']},
+'Rosca direta c/ barra':{t:'i',m:'Bíceps',p:['Em pé, barra com as palmas para cima, mãos na largura dos ombros.','Cotovelos parados ao lado do corpo.','Suba a barra dobrando os cotovelos.','Desça devagar até quase esticar.'],e:['Balançar o tronco.','Levar os cotovelos para a frente.']},
+'Rosca martelo c/ halteres':{t:'i',m:'Bíceps e antebraço',p:['Halteres ao lado do corpo, palmas viradas uma para a outra.','Cotovelos parados.','Suba mantendo a pegada assim.','Desça devagar.'],e:['Girar o punho.','Usar impulso.']},
+'Rosca alternada c/ halteres':{t:'i',m:'Bíceps',p:['Halteres ao lado do corpo.','Suba um braço girando a palma para cima.','Desça devagar e alterne.','Mantenha o tronco parado.'],e:['Balançar o corpo a cada repetição.','Descer rápido.']},
+'Rosca concentrada':{t:'i',m:'Bíceps',p:['Sentado, apoie o cotovelo na parte de dentro da coxa.','Comece com o braço esticado.','Suba até perto do ombro apertando o bíceps.','Desça devagar até esticar.'],e:['Tirar o cotovelo da coxa.','Encurtar o movimento.']},
+'Rosca scott c/ barra EZ':{t:'i',m:'Bíceps',p:['Ajuste o banco para a axila encostar no topo do apoio.','Braços apoiados, barra EZ nas mãos.','Suba a barra até perto dos ombros.','Desça devagar sem soltar embaixo.'],e:['Deixar a barra cair embaixo, o que força o cotovelo.','Tirar os braços do apoio.']},
+'Rosca 21s':{t:'i',m:'Bíceps',p:['Pegue a barra como na rosca direta.','Faça 7 repetições de baixo até a metade.','Depois 7 da metade até em cima.','Termine com 7 completas, sem descanso entre as partes.'],e:['Carga alta demais.','Perder a forma no final.']},
+'Rosca no cabo':{t:'i',m:'Bíceps',p:['Polia baixa com barra ou alça.','Cotovelos parados ao lado do corpo.','Suba dobrando os cotovelos.','Desça devagar mantendo a tensão.'],e:['Inclinar o corpo para trás.','Levar os cotovelos para a frente.']},
+'Desenvolvimento c/ halteres':{t:'c',m:'Ombros e tríceps',p:['Sentado com encosto, halteres na altura das orelhas.','Abdômen firme e costas apoiadas.','Empurre para cima até quase esticar os braços.','Desça até os halteres voltarem perto das orelhas.'],e:['Arquear muito a lombar.','Bater os halteres no topo.']},
+'Desenvolvimento militar barra':{t:'c',m:'Ombros, tríceps e abdômen',p:['Em pé, barra apoiada na frente dos ombros.','Glúteos e abdômen contraídos.','Empurre a barra para cima, tirando a cabeça do caminho.','Desça até a frente dos ombros.'],e:['Inclinar o tronco para trás.','Usar as pernas para empurrar.']},
+'Elevação lateral':{t:'i',m:'Lateral do ombro',p:['Em pé, halteres ao lado do corpo, cotovelos levemente dobrados.','Suba os braços pela lateral até a altura dos ombros.','Pense em levar os cotovelos para fora, não as mãos.','Desça devagar.'],e:['Balançar o corpo.','Subir acima dos ombros encolhendo o pescoço.']},
+'Elevação frontal':{t:'i',m:'Frente do ombro',p:['Halteres na frente das coxas.','Suba um ou os dois braços à frente até a altura dos ombros.','Cotovelos levemente dobrados.','Desça devagar.'],e:['Usar impulso do quadril.','Subir alto demais.']},
+'Face pull (corda)':{t:'i',m:'Parte de trás do ombro e meio das costas',p:['Polia na altura do rosto, corda segura por cima.','Dê um passo para trás.','Puxe a corda em direção ao rosto, abrindo as mãos e levando os cotovelos para fora e para trás.','Volte devagar.'],e:['Puxar até o peito com os cotovelos baixos.','Inclinar o corpo para trás.']},
+'Arnold press':{t:'c',m:'Ombros e tríceps',p:['Sentado, halteres na frente do rosto com as palmas viradas para você.','Ao empurrar, gire as palmas para a frente.','Termine com os braços quase esticados.','Volte girando de novo até a posição inicial.'],e:['Ir rápido e perder o controle do giro.','Arquear a lombar.']},
+'Crucifixo inverso':{t:'i',m:'Parte de trás do ombro e meio das costas',p:['Tronco inclinado à frente, costas retas, halteres pendurados.','Cotovelos levemente dobrados.','Abra os braços para os lados até a altura dos ombros.','Desça devagar.'],e:['Usar o tronco para dar impulso.','Encolher os ombros.']},
+'Elevação lateral máquina':{t:'i',m:'Lateral do ombro',p:['Ajuste o banco para o ombro ficar alinhado com o eixo da máquina.','Braços apoiados nas almofadas.','Suba até a altura dos ombros.','Desça devagar.'],e:['Encolher os ombros.','Soltar a carga.']},
+'Encolhimento c/ halteres':{t:'i',m:'Trapézio',p:['Em pé, halteres ao lado do corpo.','Braços esticados e relaxados.','Suba os ombros em direção às orelhas.','Segure 1 segundo e desça devagar.'],e:['Girar os ombros.','Dobrar os cotovelos.']},
+'Encolhimento c/ barra':{t:'i',m:'Trapézio',p:['Em pé, barra na frente das coxas, mãos na largura dos ombros.','Braços esticados.','Suba os ombros em direção às orelhas.','Segure 1 segundo e desça devagar.'],e:['Girar os ombros.','Usar as pernas para dar impulso.']},
+'Prancha frontal':{t:'i',m:'Abdômen, lombar e glúteos',p:['Apoie antebraços e pontas dos pés, cotovelos embaixo dos ombros.','Corpo reto da cabeça aos calcanhares.','Contraia abdômen e glúteos.','Respire normalmente até o fim do tempo.'],e:['Quadril caído ou alto demais.','Prender a respiração.']},
+'Prancha lateral':{t:'i',m:'Lateral do abdômen e do quadril',p:['Deite de lado e apoie o antebraço com o cotovelo embaixo do ombro.','Pés um sobre o outro.','Levante o quadril até o corpo ficar reto.','Mantenha o tempo e troque de lado.'],e:['Deixar o quadril cair.','Girar o tronco para a frente.']},
+'Elevação de pernas':{t:'i',m:'Parte de baixo do abdômen',p:['Deitado ou pendurado na barra, pernas esticadas.','Se deitado, mantenha a lombar encostada no chão.','Suba as pernas até uns 90°.','Desça devagar sem os pés tocarem o chão.'],e:['Tirar a lombar do chão.','Usar balanço.']},
+'Abdominal crunch':{t:'i',m:'Abdômen',p:['Deitado, joelhos dobrados e pés no chão.','Mãos ao lado da cabeça, sem puxar o pescoço.','Tire os ombros do chão enrolando o tronco.','Desça devagar.'],e:['Puxar a cabeça com as mãos.','Subir com impulso.']},
+'Russian twist':{t:'i',m:'Lateral do abdômen',p:['Sentado, joelhos dobrados, tronco inclinado para trás.','Segure o peso junto ao peito.','Gire o tronco de um lado para o outro.','Mantenha a coluna reta.'],e:['Arredondar as costas.','Mexer só os braços.']},
+'Ab wheel (roda)':{t:'i',m:'Abdômen inteiro',p:['De joelhos, mãos na roda embaixo dos ombros.','Contraia abdômen e glúteos.','Role à frente até onde conseguir sem a lombar afundar.','Volte puxando com o abdômen.'],e:['Deixar a lombar afundar.','Ir longe demais no começo.']},
+'Mountain climber':{t:'c',m:'Abdômen, ombros e fôlego',p:['Posição de flexão com os braços esticados.','Leve um joelho em direção ao peito.','Troque as pernas rápido.','Mantenha o quadril baixo.'],e:['Quadril alto.','Ombros passando muito à frente das mãos.']},
+'Abdominal máquina':{t:'i',m:'Abdômen',p:['Ajuste o banco e segure as alças.','Enrole o tronco para a frente contraindo o abdômen.','Volte devagar.','Solte o ar ao descer.'],e:['Puxar com os braços.','Carga que tira a forma.']},
+'Agachamento livre c/ barra':{t:'c',m:'Coxas, glúteos, posterior e abdômen',p:['Barra apoiada no trapézio, pés na largura dos ombros e pontas um pouco para fora.','Respire fundo e trave o abdômen.','Desça levando o quadril para trás e para baixo, joelhos na direção dos pés.','Desça até as coxas ficarem paralelas ao chão, ou até onde as costas seguirem retas, e suba empurrando o chão.'],e:['Joelhos entrando para dentro.','Arredondar a lombar embaixo.']},
+'Leg press 45°':{t:'c',m:'Coxas e glúteos',p:['Costas e quadril bem apoiados no banco.','Pés na largura do quadril, no meio da plataforma.','Desça até os joelhos formarem uns 90°.','Empurre sem travar os joelhos no topo.'],e:['Tirar o quadril do banco embaixo.','Travar os joelhos esticados.']},
+'Agachamento búlgaro':{t:'c',m:'Coxas e glúteos',p:['Pé de trás apoiado num banco, pé da frente um passo largo à frente.','Halteres nas mãos, tronco reto.','Desça até o joelho de trás quase tocar o chão.','Suba empurrando com a perna da frente.'],e:['Pé da frente perto demais do banco.','Joelho da frente entrando para dentro.']},
+'Cadeira extensora':{t:'i',m:'Coxa (frente)',p:['Ajuste o encosto para o joelho ficar alinhado com o eixo da máquina.','Rolo na parte de baixo da canela.','Estique as pernas e segure 1 segundo no topo.','Desça devagar.'],e:['Chutar a carga.','Tirar o quadril do banco.']},
+'Agachamento frontal':{t:'c',m:'Coxas, glúteos e abdômen',p:['Barra apoiada na frente dos ombros, cotovelos altos.','Pés na largura dos ombros.','Desça mantendo o tronco o mais reto possível.','Suba empurrando o chão.'],e:['Cotovelos caindo e a barra rolando.','Inclinar demais o tronco.']},
+'Hack squat':{t:'c',m:'Coxas e glúteos',p:['Costas apoiadas e ombros embaixo das almofadas.','Pés na largura do quadril, um pouco à frente.','Desça até uns 90° nos joelhos, ou mais se for confortável.','Suba sem travar os joelhos.'],e:['Calcanhar saindo da plataforma.','Joelhos para dentro.']},
+'Passada c/ halteres':{t:'c',m:'Coxas, glúteos e equilíbrio',p:['Em pé com halteres ao lado do corpo.','Dê um passo largo à frente.','Desça até o joelho de trás quase tocar o chão.','Empurre com a perna da frente e volte, ou avance para o próximo passo.'],e:['Passo curto demais.','Tronco caindo para a frente.']},
+'Sissy squat':{t:'i',m:'Coxa (frente)',p:['Segure num apoio para ter equilíbrio.','Fique na ponta dos pés.','Leve os joelhos para a frente e o tronco para trás, em linha reta dos joelhos à cabeça.','Desça até onde aguentar sem dor e volte.'],e:['Dobrar o quadril.','Insistir com dor no joelho.']},
+'Stiff c/ barra':{t:'c',m:'Posterior de coxa, glúteos e lombar',p:['Em pé, barra na frente das coxas, joelhos levemente dobrados.','Leve o quadril para trás com as costas retas.','Desça a barra rente às pernas até sentir alongar atrás da coxa.','Volte empurrando o quadril para a frente.'],e:['Arredondar as costas.','Dobrar demais os joelhos.']},
+'Mesa flexora':{t:'i',m:'Posterior de coxa',p:['Deite de bruços, rolo logo acima dos calcanhares.','Joelho alinhado com o eixo da máquina.','Dobre os joelhos trazendo o rolo em direção ao glúteo.','Desça devagar.'],e:['Tirar o quadril do banco.','Descer rápido.']},
+'Cadeira flexora':{t:'i',m:'Posterior de coxa',p:['Sentado, rolo atrás da canela perto do calcanhar e a trava sobre as coxas.','Joelho alinhado com o eixo.','Puxe o rolo para baixo dobrando os joelhos.','Volte devagar.'],e:['Soltar a carga.','Levantar o quadril.']},
+'Stiff unilateral c/ halter':{t:'c',m:'Posterior de coxa, glúteos e equilíbrio',p:['Em pé numa perna, halter na mão do lado oposto.','Incline o tronco à frente levando a outra perna para trás.','Costas retas e quadril nivelado.','Volte à posição em pé.'],e:['Girar o quadril para fora.','Arredondar as costas.']},
+'Good morning':{t:'c',m:'Posterior de coxa, glúteos e lombar',p:['Barra no trapézio, joelhos levemente dobrados.','Leve o quadril para trás inclinando o tronco.','Desça até o tronco quase paralelo ao chão, se a flexibilidade deixar.','Volte empurrando o quadril.'],e:['Carga alta.','Arredondar as costas.']},
+'Elevação pélvica c/ barra':{t:'c',m:'Glúteos e posterior de coxa',p:['Deitado no chão, barra sobre o quadril com uma proteção.','Joelhos dobrados e pés no chão.','Suba o quadril até alinhar tronco e coxas, apertando o glúteo.','Desça devagar.'],e:['Arquear a lombar no topo.','Empurrar com a ponta dos pés.']},
+'Hip thrust c/ barra':{t:'c',m:'Glúteos e posterior de coxa',p:['Costas apoiadas num banco na altura das escápulas, barra sobre o quadril.','Pés no chão, canelas na vertical quando estiver no topo.','Suba o quadril até alinhar com o tronco, queixo levemente para baixo.','Desça devagar.'],e:['Arquear demais a lombar.','Pés longe demais do corpo.']},
+'Elevação pélvica no solo':{t:'i',m:'Glúteos',p:['Deitado, joelhos dobrados e pés no chão.','Suba o quadril apertando o glúteo.','Segure 1 a 2 segundos no topo.','Desça devagar.'],e:['Usar a lombar em vez do glúteo.','Ir rápido.']},
+'Abdução na máquina':{t:'i',m:'Lateral do glúteo',p:['Sentado, almofadas do lado de fora dos joelhos.','Costas apoiadas.','Abra as pernas contra a resistência.','Volte devagar.'],e:['Soltar a carga.','Jogar o tronco.']},
+'Kickback no cabo':{t:'i',m:'Glúteo',p:['Tornozeleira presa na polia baixa.','Segure o apoio e incline levemente o tronco.','Leve a perna para trás e para cima apertando o glúteo.','Volte devagar.'],e:['Arquear a lombar para subir mais.','Balançar a perna.']},
+'Panturrilha em pé na máquina':{t:'i',m:'Panturrilha',p:['Ombros embaixo das almofadas, ponta dos pés na plataforma.','Joelhos esticados, sem travar.','Desça o calcanhar o máximo que der.','Suba na ponta dos pés e segure 1 segundo.'],e:['Quicar embaixo.','Fazer só metade do movimento.']},
+'Panturrilha sentado':{t:'i',m:'Panturrilha (sóleo, muito usado na corrida)',p:['Sentado, almofada sobre as coxas perto dos joelhos.','Ponta dos pés na plataforma.','Desça o calcanhar devagar.','Suba ao máximo e segure 1 segundo.'],e:['Quicar embaixo.','Ir rápido.']},
+'Panturrilha no leg press':{t:'i',m:'Panturrilha',p:['Ponta dos pés na borda de baixo da plataforma, pernas esticadas.','Destrave o aparelho com cuidado.','Empurre com a ponta dos pés.','Volte devagar alongando.'],e:['Deixar o pé escorregar.','Dobrar os joelhos.']},
+'Panturrilha em pé c/ halter':{t:'i',m:'Panturrilha',p:['Ponta do pé num degrau, halter na mão.','Segure num apoio para ter equilíbrio.','Desça o calcanhar abaixo do degrau.','Suba ao máximo.'],e:['Quicar embaixo.','Ir rápido.']},
+'Elevação de tíbia na parede':{t:'i',m:'Canela (tibial anterior)',p:['Encoste as costas numa parede com os calcanhares a uns 30 cm dela.','Pernas esticadas.','Levante a ponta dos pés o máximo que conseguir.','Desça devagar sem encostar os dedos no chão.'],e:['Ir rápido.','Dobrar os joelhos.']},
+'Panturrilha unilateral no degrau':{t:'i',m:'Panturrilha e tendão de Aquiles',p:['Numa perna só, ponta do pé num degrau.','Segure num apoio só para equilíbrio.','Desça o calcanhar devagar, contando 3 segundos.','Suba ao máximo.'],e:['Descer rápido.','Dobrar o joelho para ajudar.']},
+'Step-up c/ halteres':{t:'c',m:'Coxas, glúteos e firmeza do joelho',p:['Fique de frente para um banco ou caixa na altura do joelho.','Apoie o pé inteiro em cima.','Suba empurrando com a perna de cima, sem impulso da de baixo.','Desça devagar.'],e:['Joelho entrando para dentro.','Pegar impulso com a perna de baixo.']},
+'Ponte unilateral':{t:'i',m:'Glúteos e posterior de coxa',p:['Deitado, um pé no chão e a outra perna esticada no ar.','Suba o quadril com a perna apoiada.','Mantenha o quadril nivelado, sem cair para um lado.','Desça devagar.'],e:['Quadril torto.','Usar a lombar.']},
+'Flexão nórdica':{t:'i',m:'Posterior de coxa (ajuda a prevenir lesão)',p:['De joelhos, com alguém ou um apoio segurando seus tornozelos.','Corpo reto dos joelhos à cabeça.','Incline à frente o mais devagar que conseguir.','Apoie as mãos no chão ao cair e volte com ajuda das mãos.'],e:['Dobrar o quadril.','Cair sem controle.']},
+'Prancha Copenhagen':{t:'i',m:'Parte de dentro da coxa e abdômen',p:['Deite de lado com o antebraço no chão e o pé de cima apoiado num banco.','Para facilitar, apoie o joelho em vez do pé.','Levante o quadril até o corpo ficar reto.','Mantenha o tempo e troque de lado.'],e:['Quadril caindo.','Começar na versão difícil.']},
+'Dead bug':{t:'i',m:'Abdômen profundo',p:['Deitado de costas, braços para cima e joelhos dobrados a 90°.','Cole a lombar no chão.','Estique um braço e a perna oposta devagar.','Volte e troque o lado.'],e:['Lombar saindo do chão.','Ir rápido.']},
+'Caminhada do fazendeiro':{t:'c',m:'Pegada, abdômen, trapézio e postura',p:['Pegue um halter pesado em cada mão.','Fique bem reto, ombros para trás.','Caminhe em passos curtos por 30 a 40 metros.','Pare, descanse e repita.'],e:['Inclinar para um lado.','Encolher os ombros.']},
+'Monster walk c/ elástico':{t:'i',m:'Lateral do glúteo (firma joelho e quadril)',p:['Elástico acima dos joelhos ou nos tornozelos.','Fique meio agachado, pés na largura do quadril.','Dê passos curtos para o lado mantendo o elástico esticado.','Faça os dois sentidos.'],e:['Joelhos entrando para dentro.','Ficar em pé reto.']}
+};
+
+// ========== TIPO, EQUIPAMENTO E COMO FAZER ==========
+var EQ_L={livre:'Peso livre',maquina:'Máquina/cabo',corpo:'Peso do corpo'};
+function catInfo(name){for(var k in CAT){var l=CAT[k].ex;for(var i=0;i<l.length;i++)if(l[i].name===name)return{grp:k,eq:l[i].eq}}return null}
+function exKind(name){var h=HOWTO[name];return h?h.t:null}
+function kindL(t){return t==='c'?'Composto':t==='i'?'Isolado':''}
+function catMatch(c,f){if(f==='todos')return true;if(f==='composto')return exKind(c.name)==='c';if(f==='isolado')return exKind(c.name)==='i';return c.eq===f}
+var FILTERS=[['todos','Todos'],['composto','Composto'],['isolado','Isolado'],['livre','Peso livre'],['maquina','Máquina'],['corpo','Corpo']];
+function qn(n){return 'decodeURIComponent(\''+encodeURIComponent(n).replace(/'/g,'%27')+'\')'}
+function exChips(name,grp){var ci=catInfo(name)||{};var t=exKind(name);var g=grp||ci.grp;var h='';
+  if(t)h+='<span class="xchip k-'+t+'">'+kindL(t)+'</span>';
+  if(ci.eq)h+='<span class="xchip">'+EQ_L[ci.eq]+'</span>';
+  if(g&&CAT[g])h+='<span class="xchip">'+CAT[g].name+'</span>';
+  return h}
+var howtoEx=null;
+function openHowto(name,exId,grp){
+  howtoEx=exId?{id:exId,grp:grp}:null;
+  var h=HOWTO[name];var tip=TIPS[name];var html='<h3>'+name+'</h3><div class="xchips" style="margin:8px 0 14px">'+exChips(name,grp)+'</div>';
+  if(h){
+    html+='<div class="ht-sec"><div class="ht-lbl">Trabalha</div><div class="ht-txt">'+h.m+'</div></div>';
+    html+='<div class="ht-sec"><div class="ht-lbl">Passo a passo</div><ol class="ht-steps">'+h.p.map(function(s){return'<li>'+s+'</li>'}).join('')+'</ol></div>';
+    html+='<div class="ht-sec"><div class="ht-lbl">Evite</div><ul class="ht-err">'+h.e.map(function(s){return'<li>'+s+'</li>'}).join('')+'</ul></div>';
+  }
+  if(tip)html+='<div class="ht-sec"><div class="ht-lbl">Dica</div><div class="ht-txt">'+tip+'</div></div>';
+  if(!h&&!tip)html+='<p class="modal-sub">Ainda não tenho o passo a passo deste exercício. O vídeo abaixo mostra a execução.</p>';
+  html+='<a class="ht-video" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent('como fazer '+name+' execução correta')+'">&#9654; Ver vídeo da execução</a>';
+  if(howtoEx)html+='<button class="modal-btn" onclick="var x=howtoEx;closeHowto();openSwapModal(x.id,x.grp)">&#8644; Trocar por outro exercício</button>';
+  document.getElementById('howto-body').innerHTML=html;
+  document.getElementById('howto-modal').classList.add('show');
+}
+function closeHowto(){document.getElementById('howto-modal').classList.remove('show')}
+function dayExercises(gid){if(!EX[gid])return[];var rems=getRemovals(gid);var adds=(getAdds()[gid]||[]);
+  return EX[gid].exercises.filter(function(e){return rems.indexOf(e.id)<0}).concat(adds).map(function(o){var ex=getEx(o);return{ex:ex,grp:ex.grp||o.grp,sr:getSR(ex)}})}
+
+// ========== ARRASTAR PARA OS LADOS ==========
+var dayOff=0;
+function selDate(){var d=new Date(today);d.setDate(d.getDate()+dayOff);return d}
+function slidePane(el,dir,render){
+  if(!el||!dir){render();return}
+  el.style.transition='transform .15s ease-in,opacity .15s';el.style.transform='translateX('+(-dir*40)+'%)';el.style.opacity='0';
+  setTimeout(function(){render();el.style.transition='none';el.style.transform='translateX('+(dir*40)+'%)';void el.offsetWidth;
+    el.style.transition='transform .22s cubic-bezier(.2,.8,.2,1),opacity .22s';el.style.transform='';el.style.opacity=''},150);
+}
+function swipeable(area,pane,onPrev,onNext){
+  var x0=null,y0=0,dx=0,lock=null,t0=0;
+  area.addEventListener('touchstart',function(e){
+    if(e.touches.length>1||e.target.closest('input,textarea,select,.no-swipe')){x0=null;return}
+    if(e.touches[0].clientX<24){x0=null;return}
+    x0=e.touches[0].clientX;y0=e.touches[0].clientY;dx=0;lock=null;t0=Date.now();pane.style.transition='none'},{passive:true});
+  area.addEventListener('touchmove',function(e){if(x0===null)return;var t=e.touches[0];dx=t.clientX-x0;var dy=t.clientY-y0;
+    if(!lock&&(Math.abs(dx)>10||Math.abs(dy)>10))lock=Math.abs(dx)>Math.abs(dy)*1.2?'x':'y';
+    if(lock==='x'){pane.style.transform='translateX('+(dx*0.6)+'px)';pane.style.opacity=String(1-Math.min(Math.abs(dx)/700,.35))}},{passive:true});
+  function end(){if(x0===null)return;x0=null;if(lock!=='x'){pane.style.transform='';pane.style.opacity='';return}
+    var v=Math.abs(dx)/Math.max(1,Date.now()-t0);
+    if(Math.abs(dx)>70||(Math.abs(dx)>35&&v>0.45)){markSwiped();if(dx<0)onNext();else onPrev()}
+    else{pane.style.transition='transform .2s,opacity .2s';pane.style.transform='';pane.style.opacity=''}}
+  area.addEventListener('touchend',end);area.addEventListener('touchcancel',end);
+}
+function markSwiped(){try{localStorage.setItem('ui:swiped','1')}catch(e){}var h=document.querySelectorAll('.swipe-hint');h.forEach(function(x){x.style.display='none'})}
+function swipeHint(){var seen=false;try{seen=!!localStorage.getItem('ui:swiped')}catch(e){}return seen?'':'<div class="swipe-hint">&#8592; arraste para os lados para trocar &#8594;</div>'}
+function goDay(n,anim){var dir=n===0?(dayOff>0?-1:dayOff<0?1:0):(n>0?1:-1);if(n===0)dayOff=0;else dayOff+=n;
+  if(anim===false)dir=0;slidePane(document.getElementById('today-workouts'),dir,rToday)}
+function setDayOff(o){var dir=o>dayOff?1:o<dayOff?-1:0;dayOff=o;slidePane(document.getElementById('today-workouts'),dir,rToday)}
+function goWeek(n){var dir=n===0?(weekOff>0?-1:weekOff<0?1:0):(n>0?1:-1);if(n===0)weekOff=0;else weekOff+=n;slidePane(document.getElementById('week-grid'),dir,rWeek)}
+function openDayFromWk(ds){var d=new Date(ds+'T12:00:00');var t=new Date(todayStr+'T12:00:00');dayOff=Math.round((d-t)/864e5);
+  sw('today',document.querySelector('.nav button'))}
+function dayDots(s){var h='';if(s.gym)h+='<i class="dd gym"></i>';if(s.run)h+='<i class="dd run"></i>';if(!s.gym&&!s.run)h+='<i class="dd rest"></i>';return h}
+function renderDayStrip(sel){
+  var ws=wkStart(sel);var html='';var LET=['D','S','T','Q','Q','S','S'];
+  for(var i=0;i<7;i++){var d=new Date(ws);d.setDate(d.getDate()+i);var ds=fmt(d),s=getSch(d.getDay());
+    var off=Math.round((new Date(ds+'T12:00:00')-new Date(todayStr+'T12:00:00'))/864e5);
+    var cls='dpill'+(ds===fmt(sel)?' sel':'')+(ds===todayStr?' today':'')+(isDayDone(ds)?' done':'');
+    html+='<button class="'+cls+'" onclick="setDayOff('+off+')"><span class="dp-l">'+LET[i]+'</span><span class="dp-n">'+d.getDate()+'</span><span class="dp-dots">'+(isDayDone(ds)?'<i class="dd ok"></i>':dayDots(s))+'</span></button>'}
+  document.getElementById('day-strip').innerHTML=html;
+}
+function initSwipe(){
+  swipeable(document.getElementById('screen-today'),document.getElementById('today-workouts'),function(){goDay(-1)},function(){goDay(1)});
+  swipeable(document.getElementById('screen-week'),document.getElementById('week-grid'),function(){goWeek(-1)},function(){goWeek(1)});
+  // borda esquerda: voltar (tela de treino)
+  var det=document.getElementById('screen-detail');var bx=null,by=0,bdx=0;
+  det.addEventListener('touchstart',function(e){var t=e.touches[0];bx=t.clientX<28?t.clientX:null;by=t.clientY;bdx=0},{passive:true});
+  det.addEventListener('touchmove',function(e){if(bx===null)return;var t=e.touches[0];bdx=t.clientX-bx;if(Math.abs(t.clientY-by)>Math.abs(bdx))bx=null},{passive:true});
+  det.addEventListener('touchend',function(){if(bx!==null&&bdx>80)goBack();bx=null});
+  document.addEventListener('keydown',function(e){if(e.target.closest&&e.target.closest('input,textarea,select'))return;
+    if(document.querySelector('.modal-overlay.show'))return;
+    var a=document.querySelector('.screen.active');if(!a)return;
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){var n=e.key==='ArrowLeft'?-1:1;if(a.id==='screen-today')goDay(n);else if(a.id==='screen-week')goWeek(n)}
+    if(e.key==='Escape')closeHowto()});
+}
+
 
 // ========== REST ACTIVITIES ==========
 const REST_ACTIVITIES=[
@@ -682,14 +918,14 @@ function renderSwapGrpTabs(){
 }
 function renderSwapFilters(){
   var f=document.getElementById('swap-filters');
-  f.innerHTML=['todos','livre','maquina','corpo'].map(function(t){return '<button class="eq-filter'+(swapFilter===t?' active':'')+'" onclick="swapFilter=\''+t+'\';renderSwapFilters();renderSwapList(CAT[swapGrp],getEx(allExFlat().find(function(e){return e.id===swapTarget})).name)">'+(t==='todos'?'Todos':t==='livre'?'Peso livre':t==='maquina'?'Máquina':'Corpo')+'</button>'}).join('');
+  f.innerHTML=FILTERS.map(function(p){var t=p[0];return '<button class="eq-filter'+(swapFilter===t?' active':'')+'" onclick="swapFilter=\''+t+'\';renderSwapFilters();renderSwapList(CAT[swapGrp],getEx(allExFlat().find(function(e){return e.id===swapTarget})).name)">'+p[1]+'</button>'}).join('');
 }
 function renderSwapList(cat,curName){
   var eqL={livre:'Peso livre',maquina:'Máquina',corpo:'Corpo'};
   var html='';
-  cat.ex.filter(function(c){return swapFilter==='todos'||c.eq===swapFilter}).forEach(function(c){
+  cat.ex.filter(function(c){return catMatch(c,swapFilter)}).forEach(function(c){
     var isCur=c.name===curName;
-    html+='<div class="swap-item'+(isCur?' current':'')+'" onclick="doSwap(\''+swapTarget+'\',\''+c.name.replace(/'/g,"\\'")+'\','+c.defKg+',\''+c.unit+'\')"><div><div class="swap-name">'+c.name+'<span class="eq-tag '+c.eq+'">'+(eqL[c.eq]||c.eq)+'</span></div><div class="swap-info">'+(c.defKg>0?c.defKg+'kg':'corporal')+' · '+c.unit+'</div></div>'+(isCur?'<span class="swap-badge">atual</span>':'')+'</div>';
+    html+='<div class="swap-item'+(isCur?' current':'')+'" onclick="doSwap(\''+swapTarget+'\',\''+c.name.replace(/'/g,"\\'")+'\','+c.defKg+',\''+c.unit+'\')"><div><div class="swap-name">'+c.name+'<span class="eq-tag '+c.eq+'">'+(eqL[c.eq]||c.eq)+'</span></div><div class="swap-info">'+(exKind(c.name)?kindL(exKind(c.name))+' · ':'')+(c.defKg>0?c.defKg+'kg':'corporal')+' · '+c.unit+'</div></div><div class="swap-right">'+(isCur?'<span class="swap-badge">atual</span>':'')+'<button class="sw-info-btn" aria-label="Como fazer" onclick="event.stopPropagation();openHowto('+qn(c.name)+')">?</button></div></div>';
   });
   if(!html)html='<p style="color:var(--text3);font-size:13px;padding:12px 0">Nenhum exercício nesta categoria</p>';
   document.getElementById('swap-list').innerHTML=html;
@@ -718,13 +954,13 @@ function addStep2(grp){
 }
 function renderAddFilters(){
   var f=document.getElementById('add-filters');
-  f.innerHTML=['todos','livre','maquina','corpo'].map(function(t){return '<button class="eq-filter'+(addFilter===t?' active':'')+'" onclick="addFilter=\''+t+'\';renderAddFilters();renderAddList()">'+(t==='todos'?'Todos':t==='livre'?'Peso livre':t==='maquina'?'Máquina':'Corpo')+'</button>'}).join('');
+  f.innerHTML=FILTERS.map(function(p){var t=p[0];return '<button class="eq-filter'+(addFilter===t?' active':'')+'" onclick="addFilter=\''+t+'\';renderAddFilters();renderAddList()">'+p[1]+'</button>'}).join('');
 }
 function renderAddList(){
   var cat=CAT[addGrp];var eqL={livre:'Peso livre',maquina:'Máquina',corpo:'Corpo'};
   var html='';
-  cat.ex.filter(function(c){return addFilter==='todos'||c.eq===addFilter}).forEach(function(c){
-    html+='<div class="swap-item" onclick="doAdd(\''+addGrp+'\',\''+c.name.replace(/'/g,"\\'")+'\','+c.defKg+',\''+c.unit+'\')"><div><div class="swap-name">'+c.name+'<span class="eq-tag '+c.eq+'">'+(eqL[c.eq]||c.eq)+'</span></div><div class="swap-info">'+(c.defKg>0?c.defKg+'kg':'corporal')+' · '+c.unit+'</div></div></div>';
+  cat.ex.filter(function(c){return catMatch(c,addFilter)}).forEach(function(c){
+    html+='<div class="swap-item" onclick="doAdd(\''+addGrp+'\',\''+c.name.replace(/'/g,"\\'")+'\','+c.defKg+',\''+c.unit+'\')"><div><div class="swap-name">'+c.name+'<span class="eq-tag '+c.eq+'">'+(eqL[c.eq]||c.eq)+'</span></div><div class="swap-info">'+(exKind(c.name)?kindL(exKind(c.name))+' · ':'')+(c.defKg>0?c.defKg+'kg':'corporal')+' · '+c.unit+'</div></div><div class="swap-right"><button class="sw-info-btn" aria-label="Como fazer" onclick="event.stopPropagation();openHowto('+qn(c.name)+')">?</button></div></div>';
   });
   document.getElementById('add-list').innerHTML=html;
 }
@@ -825,29 +1061,32 @@ function streak(){var s=0;var d=new Date(today);for(var i=0;i<365;i++){var ds=fm
 
 function sw(n,b){document.querySelectorAll('.screen').forEach(function(s){s.classList.remove('active')});document.getElementById('screen-'+n).classList.add('active');document.querySelectorAll('.nav button').forEach(function(x){x.classList.remove('active')});if(b)b.classList.add('active');if(n==='today')rToday();if(n==='week')rWeek();if(n==='history')rHist()}
 
-function rToday(){var h=today.getHours();document.getElementById('greeting').textContent=(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+' \ud83d\udcaa';document.getElementById('today-date').textContent=today.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});updMeso(mesoWk());var sc=getSch(today.getDay());var html='';
-if(sc.type==='rest'){
-  html+=mkCard(null,sc.label,sc.sub,'rest',todayStr);
-  html+='<div class="rest-activities">';
-  REST_ACTIVITIES.forEach(function(a){html+='<div class="rest-card"><div class="rest-icon">'+a.icon+'</div><div class="rest-info"><h4>'+a.name+'</h4><p>'+a.desc+'</p></div></div>'});
-  html+='</div>';
-}else{
-  if(sc.gym){var w=EX[sc.gym];var dur=estDuration(sc.gym,sc.run);var durH=dur>0?'<div class="duration-badge">\u23f1 ~'+dur+'min</div>':'';html+='<div class="workout-card'+(isDone(todayStr)?' done':'')+'" onclick="openD(\''+sc.gym+'\',\''+todayStr+'\')"><div class="wc-top">'+(isDone(todayStr)?'<span class="wc-badge done-badge">Concluído</span>':'<span class="wc-badge gym">Musculação</span>')+'<span class="wc-arrow">\u2192</span></div><div class="wc-title">'+w.name+'</div><div class="wc-sub">'+w.sub+'</div>'+durH+'</div>'}
-  if(sc.run){var r=getRunDef(sc.run)||{name:sc.run,dist:'?',pace:'-'};html+=mkCard(sc.run,r.name,r.dist+' · '+r.pace,'run',todayStr,1)}
-}
-  html+='<div class="week-summary"><h3>Sua semana</h3>';
-  var ws=wkStart(today);
-  for(var i=0;i<7;i++){var d=new Date(ws);d.setDate(d.getDate()+i);var ds=fmt(d),s=getSch(d.getDay()),dn=isDone(ds),lg=gLog(ds);var isT=ds===todayStr;
-    var tags='';var checks='';
-    if(s.type==='rest')tags='<span class="ws-tag rest-tag">'+s.label+'</span>';
-    else{if(s.gym){tags+='<span class="ws-tag gym-tag">'+EX[s.gym].sub+'</span>';if(dn)checks+='<span class="ws-done">\u2713</span>'}if(s.run){tags+='<span class="ws-tag run-tag">'+(getRunDef(s.run)||{dist:'?'}).dist+'</span>';if(lg.runDone)checks+='<span class="ws-done">\u2713</span>'}}
-    html+='<div class="ws-row"><span class="ws-day'+(isT?' ws-today':'')+'">'+s.day+'</span><div class="ws-tags">'+tags+'</div><div style="display:flex;gap:4px">'+checks+'</div></div>'}
-  html+='</div>';
+function rToday(){var sel=selDate(),ds=fmt(sel),isT=dayOff===0;var h=today.getHours();
+  var wd=sel.toLocaleDateString('pt-BR',{weekday:'long'});wd=wd.charAt(0).toUpperCase()+wd.slice(1);
+  document.getElementById('greeting').textContent=isT?(h<12?'Bom dia':h<18?'Boa tarde':'Boa noite')+' \ud83d\udcaa':(dayOff===1?'Amanhã':dayOff===-1?'Ontem':wd);
+  document.getElementById('today-date').textContent=isT?sel.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'}):sel.toLocaleDateString('pt-BR',{day:'numeric',month:'long'})+(dayOff>0?' · daqui a '+dayOff+(dayOff===1?' dia':' dias'):' · há '+(-dayOff)+(dayOff===-1?' dia':' dias'));
+  document.getElementById('today-back').style.display=isT?'none':'';
+  updMeso(mesoWk());renderDayStrip(sel);
+  var sc=getSch(sel.getDay());var html='';
+  if(sc.type==='rest'){
+    html+=mkCard(null,sc.label,sc.sub,'rest',ds);
+    html+='<div class="rest-activities">';
+    REST_ACTIVITIES.forEach(function(a){html+='<div class="rest-card"><div class="rest-icon">'+a.icon+'</div><div class="rest-info"><h4>'+a.name+'</h4><p>'+a.desc+'</p></div></div>'});
+    html+='</div>';
+  }else{
+    if(sc.gym&&EX[sc.gym]){var w=EX[sc.gym];var dn=isGymDone(ds);var dur=estDuration(sc.gym,sc.run);var durH=dur>0?'<div class="duration-badge">\u23f1 ~'+dur+'min</div>':'';
+      var list=dayExercises(sc.gym);var dl=mesoWk()===4;
+      var exH='<div class="day-ex"><div class="day-ex-h">Exercícios · toque para ver como fazer</div>'+list.map(function(o,i){var nm=o.ex.name;return'<div class="day-ex-row" onclick="event.stopPropagation();openHowto('+qn(nm)+',\''+o.ex.id+'\',\''+o.grp+'\')"><span class="dxr-n">'+(i+1)+'</span><span class="dxr-name">'+nm+'<span class="dxr-k">'+kindL(exKind(nm))+'</span></span><span class="dxr-sr">'+(dl?2:o.sr.sets)+'\u00d7'+o.sr.reps+'</span><span class="dxr-i">?</span></div>'}).join('')+'</div>';
+      html+='<div class="workout-card'+(dn?' done':'')+'" onclick="openD(\''+sc.gym+'\',\''+ds+'\')"><div class="wc-top">'+(dn?'<span class="wc-badge done-badge">Concluído</span>':'<span class="wc-badge gym">Musculação</span>')+'<span class="wc-arrow">\u2192</span></div><div class="wc-title">'+w.name+'</div><div class="wc-sub">'+w.sub+'</div>'+durH+exH+'<div class="wc-cta">'+(dn?'Ver o treino':isT?'Começar treino':'Abrir treino')+' \u2192</div></div>'}
+    if(sc.run){var r=getRunDef(sc.run)||{name:sc.run,dist:'?',pace:'-'};html+=mkCard(sc.run,r.name,r.dist+' · '+r.pace,'run',ds,1)}
+  }
+  html+=swipeHint();
   document.getElementById('today-workouts').innerHTML=html}
+
 
 function mkCard(id,t,s,bg,ds,isR){var dn=bg==='rest'?false:(isR?isRunDone(ds):isGymDone(ds));var oc=id&&!isR?' onclick="openD(\''+id+'\',\''+ds+'\')"':(id&&isR?' onclick="openR(\''+id+'\',\''+ds+'\')"':'');var ar=id?'<span class="wc-arrow">\u2192</span>':'';var badge=dn?'<span class="wc-badge done-badge">Concluído</span>':'<span class="wc-badge '+bg+'">'+(bg==='gym'?'Musculação':bg==='run'?'Corrida':'Descanso')+'</span>';return'<div class="workout-card'+(dn?' done':'')+'"'+oc+'><div class="wc-top">'+badge+ar+'</div><div class="wc-title">'+t+'</div><div class="wc-sub">'+s+'</div></div>'}
 
-function toggleCard(exId,evt){if(evt.target.closest('.ex-check')||evt.target.closest('.set-weight')||evt.target.closest('.set-reps')||evt.target.closest('.fb-btn')||evt.target.closest('.timer-trigger')||evt.target.closest('.apply-all')||evt.target.closest('.ex-name'))return;document.getElementById('card-'+exId).classList.toggle('open')}
+function toggleCard(exId,evt){if(evt.target.closest('.ex-check')||evt.target.closest('.set-weight')||evt.target.closest('.set-reps')||evt.target.closest('.fb-btn')||evt.target.closest('.timer-trigger')||evt.target.closest('.apply-all')||evt.target.closest('.ex-name')||evt.target.closest('.howto-btn')||evt.target.closest('.ex-swap'))return;document.getElementById('card-'+exId).classList.toggle('open')}
 function toggleAllEx(){allExpanded=!allExpanded;document.querySelectorAll('.exercise-card').forEach(function(c){if(allExpanded)c.classList.add('open');else c.classList.remove('open')});document.getElementById('toggle-all').textContent=allExpanded?'Minimizar todos':'Expandir todos'}
 
 function buildRunHtml(runKey,ds){
@@ -892,7 +1131,7 @@ function openD(gid,ds){
     var fbLast=lastFeedback(ex.id);
     var sug=isBW?null:suggestLoad(ex,pr,(fb||fbLast),mw,orig.compound,reps);
     var sugHtml=sug?'<div class="load-sug">🎯 Sugestão: <b>'+fmtKg(sug.kg)+' '+ex.unit+'</b> · '+sug.reason+'</div>':'';
-    html+='<div class="exercise-card'+(dn?' completed':'')+'" id="card-'+ex.id+'"><div class="ex-top" onclick="toggleCard(\''+ex.id+'\',event)"><button class="ex-check" onclick="togEx(\''+ex.id+'\')">\u2713</button><span class="ex-name" onclick="openSwapModal(\''+ex.id+'\',\''+grp+'\')">'+ex.name+swapBadge+warmupTag+prHtml+'</span><span class="ex-target">'+sc+'\u00d7'+reps+'</span><span class="ex-chevron">\u25b8</span></div><div class="ex-body"><div class="ex-body-inner">'+tipHtml+warmupHint+sugHtml+'<div class="edit-sr"><span>Séries</span><input type="number" inputmode="numeric" value="'+sr.sets+'" onchange="editSR(\''+ex.id+'\',\'sets\',+this.value);openD(\''+gid+'\',\''+ds+'\')"><span>Reps</span><input type="text" value="'+reps+'" style="width:60px" onchange="editSR(\''+ex.id+'\',\'reps\',this.value);openD(\''+gid+'\',\''+ds+'\')"></div>'+(!isBW?'<div class="ex-sets">'+setsH+'</div><button class="apply-all" id="aa-'+ex.id+'" onclick="applyAll(\''+ex.id+'\','+sc+')">Aplicar em todas as séries</button>':'<div class="ex-sets">'+setsH+'</div>')+prevHtml+histHtml+fbRow+'<div class="ex-actions"><button class="timer-trigger" onclick="startT('+ex.rest+')">\u23f1 Descanso '+ex.rest+'s</button><button class="ex-remove" onclick="if(confirm(\'Remover '+ex.name.replace(/'/g,"\\'")+' ?\'))removeEx(\''+ex.id+'\')">\u2715</button></div></div></div></div>';
+    html+='<div class="exercise-card'+(dn?' completed':'')+'" id="card-'+ex.id+'"><div class="ex-top" onclick="toggleCard(\''+ex.id+'\',event)"><button class="ex-check" onclick="togEx(\''+ex.id+'\')">\u2713</button><span class="ex-name" onclick="openHowto('+qn(ex.name)+',\''+ex.id+'\',\''+grp+'\')">'+ex.name+swapBadge+warmupTag+prHtml+'</span><span class="ex-target">'+sc+'\u00d7'+reps+'</span><span class="ex-chevron">\u25b8</span></div><div class="ex-body"><div class="ex-body-inner"><div class="ex-howto"><div class="xchips">'+exChips(ex.name,grp)+'</div><button class="howto-btn" onclick="openHowto('+qn(ex.name)+',\''+ex.id+'\',\''+grp+'\')">Como fazer</button></div>'+tipHtml+warmupHint+sugHtml+'<div class="edit-sr"><span>Séries</span><input type="number" inputmode="numeric" value="'+sr.sets+'" onchange="editSR(\''+ex.id+'\',\'sets\',+this.value);openD(\''+gid+'\',\''+ds+'\')"><span>Reps</span><input type="text" value="'+reps+'" style="width:60px" onchange="editSR(\''+ex.id+'\',\'reps\',this.value);openD(\''+gid+'\',\''+ds+'\')"></div>'+(!isBW?'<div class="ex-sets">'+setsH+'</div><button class="apply-all" id="aa-'+ex.id+'" onclick="applyAll(\''+ex.id+'\','+sc+')">Aplicar em todas as séries</button>':'<div class="ex-sets">'+setsH+'</div>')+prevHtml+histHtml+fbRow+'<div class="ex-actions"><button class="timer-trigger" onclick="startT('+ex.rest+')">\u23f1 Descanso '+ex.rest+'s</button><button class="ex-swap" onclick="openSwapModal(\''+ex.id+'\',\''+grp+'\')">\u21c4 Trocar</button><button class="ex-remove" onclick="if(confirm(\'Remover '+ex.name.replace(/'/g,"\\'")+' ?\'))removeEx(\''+ex.id+'\')">\u2715</button></div></div></div></div>';
   });
   html+='<button class="add-ex-btn" onclick="openAddModal()">+ Adicionar exercício</button>';
   if(cur.run){html+=buildRunHtml(cur.run,ds)}
@@ -929,8 +1168,8 @@ function showMesoModal(){document.getElementById('meso-status').textContent='Sem
 function closeMesoModal(){document.getElementById('meso-modal').classList.remove('show')}
 function resetMeso(){setMesoSt(todayStr);closeMesoModal();rToday()}
 function navWeek(n){if(n===0)weekOff=0;else weekOff+=n;rWeek()}
-function rWeek(){var base=new Date(today);base.setDate(base.getDate()+weekOff*7);var ws=wkStart(base),we=new Date(ws);we.setDate(we.getDate()+6);document.getElementById('week-range').textContent=ws.toLocaleDateString('pt-BR',{day:'numeric',month:'short'})+' \u2014 '+we.toLocaleDateString('pt-BR',{day:'numeric',month:'short'});document.getElementById('week-today-btn').style.display=weekOff===0?'none':'block';updMeso(mesoWk());var html='';for(var i=0;i<7;i++){var d=new Date(ws);d.setDate(d.getDate()+i);var ds=fmt(d),sc=getSch(d.getDay());var isT=ds===todayStr,dn=isDayDone(ds);var cls='week-day';if(isT)cls+=' today';if(dn)cls+=' done';html+='<div class="'+cls+'" onclick="openFromWk(\''+ds+'\','+d.getDay()+')"><div class="wd-name">'+sc.day+'</div><div class="wd-num">'+d.getDate()+'</div><div class="wd-type">'+sc.label+'</div></div>'}document.getElementById('week-grid').innerHTML=html}
-function openFromWk(ds,dow){var s=getSch(dow);if(s.gym)openD(s.gym,ds);else if(s.run)openR(s.run,ds)}
+function rWeek(){var base=new Date(today);base.setDate(base.getDate()+weekOff*7);var ws=wkStart(base),we=new Date(ws);we.setDate(we.getDate()+6);document.getElementById('week-range').textContent=ws.toLocaleDateString('pt-BR',{day:'numeric',month:'short'})+' \u2014 '+we.toLocaleDateString('pt-BR',{day:'numeric',month:'short'});document.getElementById('week-today-btn').style.display=weekOff===0?'none':'block';updMeso(mesoWk());var html='';for(var i=0;i<7;i++){var d=new Date(ws);d.setDate(d.getDate()+i);var ds=fmt(d),sc=getSch(d.getDay());var isT=ds===todayStr,dn=isDayDone(ds);var cls='week-day';if(isT)cls+=' today';if(dn)cls+=' done';html+='<div class="'+cls+'" onclick="openFromWk(\''+ds+'\','+d.getDay()+')"><div class="wd-name">'+sc.day+'</div><div class="wd-num">'+d.getDate()+'</div><div class="wd-type">'+sc.label+'</div><div class="wd-dots">'+(dn?'<i class="dd ok"></i>':dayDots(sc))+'</div></div>'}document.getElementById('week-grid').innerHTML=html;document.getElementById('week-hint').innerHTML=swipeHint()}
+function openFromWk(ds,dow){var s=getSch(dow);if(s.gym)openD(s.gym,ds);else if(s.run)openR(s.run,ds);else openDayFromWk(ds)}
 function openSchedEditor(){
   var html='';
   for(var i=0;i<7;i++){
@@ -1320,7 +1559,7 @@ document.addEventListener('visibilitychange',function(){if(syncOn())syncNow()});
 window.addEventListener('online',function(){if(syncOn())syncNow()});
 if(syncOn())setTimeout(syncNow,800);
 
-if(!ld('treino:meso:start'))setMesoSt(todayStr);rToday();
+if(!ld('treino:meso:start'))setMesoSt(todayStr);initSwipe();rToday();
 if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
 </script>
 </body>
